@@ -1,0 +1,114 @@
+# Fichier .gitignore pour le système de recommandation de filières
+
+# Environnements virtuels Python
+venv/
+env/
+.venv/
+ENV/
+dbenv/
+
+# Fichiers de configuration sensible
+.env
+.env.local
+.env.production
+.env.development
+
+# Base de données ChromaDB
+data/chroma_db/
+*.chroma/
+
+# Fichiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / installation
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# Installateurs
+*.exe
+*.msi
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+temp/
+tmp/
+
+# Fichiers de données sensibles
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers de sauvegarde
+backup/
+*.bak
+
+# Fichiers de streamlit
+.streamlit/
+
+# Fichiers générés par l'application
+recommendation_cache/
+embeddings_cache/
+
+# Fichiers CSV de données (optionnel - à commenter si vous voulez les versionner)
+# seedcoef.csv
+# unidata.csv
+
+# Fichiers de modèles ML (peuvent être très lourds)
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Fichiers de téléchargements
+downloads/
+
+# Certificats SSL
+*.pem
+*.key
+*.crt
+
+# Fichiers de déploiement
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Documentation générée
+docs/_build/
+
+# Fichiers de développement
+.devcontainer/

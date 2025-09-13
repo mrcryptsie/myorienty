@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MyOrienty — Recommandations de filières</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="./logo.svg" alt="MyOrienty logo" class="logo">
+      <div>
+        <h1>MyOrienty</h1>
+        <p class="tag">Première plateforme intelligente de recommandations des filières et métiers</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <button id="btn-explore" class="btn ghost">Explorer</button>
+      <button id="btn-train" class="btn">Entraîner RL</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="panel left">
+      <h2>Profil étudiant</h2>
+      <form id="student-form">
+        <div class="form-row">
+          <label>Nom</label>
+          <input type="text" id="nom" placeholder="Nom" required>
+        </div>
+        <div class="form-row">
+          <label>Prénom</label>
+          <input type="text" id="prenom" placeholder="Prénom" required>
+        </div>
+        <div class="form-row">
+          <label>Série</label>
+          <select id="serie">
+            <option value="1">Série A</option>
+            <option value="2">Série B</option>
+            <option value="3">Série C</option>
+          </select>
+        </div>
+        <div class="form-row notes">
+          <label>Notes (matiere_id:note)</label>
+          <textarea id="notes" placeholder="ex: 1:15,2:12,3:14"></textarea>
+        </div>
+        <div class="form-row">
+          <label>Aspirations (séparées par ;)</label>
+          <input id="aspirations" placeholder="Ingénierie; Management; Santé">
+        </div>
+        <div class="form-row actions">
+          <button id="btn-generate" class="btn primary">Générer recommandations</button>
+          <div id="progress" class="progress-hidden">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+      </form>
+      <div class="help">Astuce: vous pouvez simuler un étudiant pour tester le RL et les feedbacks.</div>
+    </section>
+
+    <section class="panel right">
+      <h2>Résultats</h2>
+      <div id="results" class="results-grid">
+        <!-- cartes générées ici -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© MyOrienty - 2025 • Tous droits réservés</small>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

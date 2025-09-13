@@ -1,0 +1,12 @@
+sentence-transformers
+chromadb
+torch
+scikit-learn
+numpy
+pandas
+sqlalchemy
+psycopg2-binary
+matplotlib
+seaborn
+python-dotenv
+tqdm
